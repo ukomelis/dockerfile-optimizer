@@ -1,0 +1,19 @@
+﻿# Dotnet
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.config
+
+# Node
+node_modules/
+dist/
+build/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

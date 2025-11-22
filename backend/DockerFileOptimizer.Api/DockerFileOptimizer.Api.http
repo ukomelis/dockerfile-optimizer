@@ -1,6 +1,6 @@
-@DockerFileOptimizer.Api_HostAddress = http://localhost:5101
+@DockerfileOptimizer.Api_HostAddress = http://localhost:5064
 
-GET {{DockerFileOptimizer.Api_HostAddress}}/weatherforecast/
+GET {{DockerfileOptimizer.Api_HostAddress}}/weatherforecast/
 Accept: application/json
 
 ###
